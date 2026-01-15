@@ -1,0 +1,1059 @@
+schema: stage
+table: app_main_2024
+columns:
+- name: applicationid
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_product
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_program
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_type
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_group
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: merchantid
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: businessname
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: merch_phone_main
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: clientid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_affiliateid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_affiliatename
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_referenceid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_url
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_sourceip
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_domain
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_medium
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_campaign
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_term
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_content
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_gclid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_ppccode
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_preapprovedcode
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_promo
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_affiliatesourceid
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_affiliatesourcename
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referral_consenttoremarket
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: partner_sid_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: prospect_date
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationinitiateddate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationdate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationapprovaldate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: updatedon
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationstatus_statusid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationstatus_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationstatus_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationstatus_label
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationstatus_date
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationstatus_merchantportal
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referralcoordinator_id
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: referralcoordinator_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fslopener_id
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fslopener_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: loancoordinator_id
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: loancoordinator_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: creditspecialist_id
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: creditspecialist_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: qaspecialist_id
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: qaspecialist_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fraudspecialist_id
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fraudspecialist_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: relationshipmanager_id
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: relationshipmanager_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: merchant_agent
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: customerid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_firstname
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_middlename
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_lastname
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_address
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_address2
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_city
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_state
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_zipcode
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_country
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_addresstype
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_phone_number
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_phone_ext
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_phone_type
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_phone_isverified
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_phone_number_cell
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_phone_number_home
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_phone_number_work
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_ssn
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_dob
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_email
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: mla_flag
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_employmentstatus
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_source
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_occupation
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_employername
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_employerphone
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_employmentyears
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_grossmonthlyincome
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_rentorown
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_monthlyrentormortgage
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: stated_taxfilingstatuscode
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: income_source
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: income_amount
+  type: numeric
+  nullable: true
+  default: null
+  is_primary: false
+- name: employment_source
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: employment_status
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrower_bank_acctid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: reference_fullname
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: reference_phone
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: reference_relationship
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: purpose_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: purpose_label
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: servicedate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: originalrequestedamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: requestedamount
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: state_origination
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: allowcontact
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: ispersonreceivingservice
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: hasapplicationconsented
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: consenttoforward
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: consentelectroniccommunication
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: consenttocredit
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: consenttotermsandconditions
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: consenttoreceivemessages
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: ach_enabled
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: submitted_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: submitted_date
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_sent
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_sentdate
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: enrolledwithdsc
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decisionid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_source
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_status
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decisiondate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_status_final
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_status_pagaya
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_status_theorem
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: regbdecisiondate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: plan_internalname
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: plan_internaldescriptor
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fico
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: vantage4
+  type: numeric
+  nullable: true
+  default: null
+  is_primary: false
+- name: promo_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: promo_label
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: approvalamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: maxapprovedamount
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: approval_term
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: approval_intrate
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: approval_apr
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: total_offers_approved_gds
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: approved_offers_gds
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_reason1
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_reason2
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_reason3
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_reason4
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_reason5
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_factors1
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_factors2
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_factors3
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_factors4
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_factors5
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_emailsent
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_emailsentdate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_outsidebureau_decision
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fsl_preselectiondate
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fastpass_isruleenabled
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fastpass_complete
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: appnotes
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: ibvcomplete
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_generatedon
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_requestedamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_term
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_rate
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_paymentamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_apr
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_originationfees
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_originationpercentage
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_payoutamount
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_payoutpercentage
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_expirationdate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_riskband
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_approvalamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_downpayment
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_amounttaken
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_zipterm
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_firstpaymentdate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_finalpaymentdate
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_regularpaymentamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_finalpaymentamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_totalpaymentamount
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_financecharge
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_principalamount
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_contractapr
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_notedate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_latefee
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_nsffee
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_maxnsffee
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_maxlatefee
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: lender_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: lender_label
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: lenderstatus_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: lenderstatus_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: lenderstatus_label
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: randomnumber
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: servicer_boarding
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: loangroup_boarding
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: visible
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: exclude_review_email
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: universalapp_flag
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: issuingbank
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fastscreenid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: downpaymentid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: lusa_decision_model
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: updateddate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: servicedate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: applicationstatusdate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: updatedon_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fsl_preselectiondate_full
+  type: text
+  nullable: true
+  default: null
+  is_primary: false
+- name: vantage4_backup
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: decisiondate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: regbdecisiondate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_declined_emailsentdate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_expirationdate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_firstpaymentdate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: contract_notedate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+indexes: []
+unique_constraints: []
+joins: []
+enums: {}
+keywords:
+- app_main_2024

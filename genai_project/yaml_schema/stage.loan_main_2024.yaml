@@ -1,0 +1,399 @@
+schema: stage
+table: loan_main_2024
+columns:
+- name: loannumber
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: customerid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decisionid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: decision_source
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: notedate
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: fundeddate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: purchasedate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: noteprincipal
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: amountfinanced
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: originationfee
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: intrate
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: apr
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: term
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: zipterm
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: riskband
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: fico
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: vantage4
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: dti
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: annualincome
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: state
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: firstpaymentdate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: maturitydate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: paymentfrequency
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: regularpayments
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: finalpayment
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: mla_flag
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: mla_intrate
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: late_fee
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: nsf_fee
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: requestedamount
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: approvalamount
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: downpayment
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: amountfunded
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: merchantdiscount
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: payoutrate
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: merchantdiscountrate
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: financecharge
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: achsent_flag
+  type: boolean
+  nullable: true
+  default: null
+  is_primary: false
+- name: achsent_date
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: achsent_transactionid
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: ach_sameday
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: borrowerach_orig
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_name
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_program
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_type
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_product
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: channel_group
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: merchantid
+  type: integer
+  nullable: true
+  default: null
+  is_primary: false
+- name: businessname
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: purpose_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: purpose_label
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: servicer_boarding
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: loangroup_boarding
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: purchasedate_investor
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: serviceconfirm_requestsentdate
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: serviceconfirm_confirmation
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: serviceconfirm_confirmationdate
+  type: double precision
+  nullable: true
+  default: null
+  is_primary: false
+- name: serviceconfirm_status_code
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: serviceconfirm_status_label
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: serviceconfirm_statusdate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: updateddate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: reportdate
+  type: date
+  nullable: true
+  default: null
+  is_primary: false
+- name: arixid
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: arixstatus
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: arix_decisionmodel
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: arix_modelscore
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: arix_strategy
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: arix_probabilityofbad
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: issuingbank
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: chargeoffs
+  type: numeric
+  nullable: true
+  default: null
+  is_primary: false
+- name: reportdate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: purchasedate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: firstpaymentdate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: updateddate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: maturitydate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: achsend_date_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+- name: serviceconfirm_statusdate_full
+  type: character varying
+  nullable: true
+  default: null
+  is_primary: false
+indexes: []
+unique_constraints: []
+joins: []
+enums: {}
+keywords:
+- loan_main_2024
