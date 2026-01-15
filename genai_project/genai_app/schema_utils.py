@@ -44,7 +44,8 @@ def get_schema_embedder():
         from sentence_transformers import SentenceTransformer
         print("🔄 [Schema Utils] Loading all-MiniLM-L6-v2 embedder...")
 
-        _embedder = SentenceTransformer("/home/prochurn/Convo_AI/DEV-Conv-Backend/genai_project/offline_models/all-MiniLM-L6-v2", device="cpu")
+        _embedder = SentenceTransformer("all-MiniLM-L6-v2")
+        # _embedder = SentenceTransformer("/home/prochurn/Convo_AI/DEV-Conv-Backend/genai_project/offline_models/all-MiniLM-L6-v2", device="cpu")
 
         print("✅ [Schema Utils] Embedder loaded successfully")
     return _embedder

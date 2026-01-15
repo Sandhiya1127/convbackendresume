@@ -230,18 +230,36 @@ WSGI_APPLICATION = 'genai_project.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.postgresql',
+#         'NAME': 'genai_standalone',
+#         'OPTIONS': {
+#             'options': '-c search_path=public'
+#         },
+#         'USER': 'appadmin',
+#         'PASSWORD': 'prowesstics',
+#         'HOST': '4.240.103.161',
+#         'PORT': '5432',
+#     }
+
+
+import os
+
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'genai_standalone',
+        'NAME': os.getenv('POSTGRES_DB1'),
+        'USER': os.getenv('POSTGRES_USER1'),
+        'PASSWORD': os.getenv('POSTGRES_PASSWORD1'),
+        'HOST': os.getenv('POSTGRES_HOST1'),
+        'PORT': os.getenv('POSTGRES_PORT1', '5432'),
         'OPTIONS': {
+            'sslmode': 'require',
             'options': '-c search_path=public'
-        },
-        'USER': 'appadmin',
-        'PASSWORD': 'prowesstics',
-        'HOST': '4.240.103.161',
-        'PORT': '5432',
+        }
     }
+
     # 'default': {
     #     'ENGINE': 'django.db.backends.postgresql',
     #     'NAME': 'genai',

@@ -33,12 +33,12 @@ collection = client.get_or_create_collection("schemas")
 # embedder = SentenceTransformer("all-MiniLM-L6-v2")  # small, fast model
 from sentence_transformers import SentenceTransformer
 
-# OLD: embedder = SentenceTransformer("all-MiniLM-L6-v2")
+embedder = SentenceTransformer("all-MiniLM-L6-v2")
 
 # NEW: load from local offline folder
-embedder = SentenceTransformer(
-    "/home/prochurn/Convo_AI/DEV-Conv-Backend/genai_project/offline_models/all-MiniLM-L6-v2"
-)
+# embedder = SentenceTransformer(
+#     "/home/prochurn/Convo_AI/DEV-Conv-Backend/genai_project/offline_models/all-MiniLM-L6-v2"
+# )
 
 
 
@@ -34020,12 +34020,12 @@ from sentence_transformers import SentenceTransformer
 # embedder = SentenceTransformer("all-MiniLM-L6-v2")  # small, fast model
 from sentence_transformers import SentenceTransformer
 
-# OLD: embedder = SentenceTransformer("all-MiniLM-L6-v2")
+embedder = SentenceTransformer("all-MiniLM-L6-v2")
 
 # NEW: load from local offline folder
-embedder = SentenceTransformer(
-    "/home/prochurn/Convo_AI/DEV-Conv-Backend/genai_project/offline_models/all-MiniLM-L6-v2"
-)
+# embedder = SentenceTransformer(
+#     "/home/prochurn/Convo_AI/DEV-Conv-Backend/genai_project/offline_models/all-MiniLM-L6-v2"
+# )
 
 
 print("✅ ChromaDB initialized with collection: schema_embeddings")
